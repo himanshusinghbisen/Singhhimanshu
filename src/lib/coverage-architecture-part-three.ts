@@ -11,7 +11,7 @@ export const coverageArchitecturePartThree: BlogPost[] = [
       "Healthcare Eligibility and Enrollment Workflows Across Coverage Programs",
     seoDescription:
       "Learn how payer platforms should represent eligibility, enrollment, effectuation, and dual-eligible transitions for commercial, Medicare, Medicaid, and Marketplace coverage.",
-    date: "2026-12-26",
+    date: "2026-12-12",
     readingMinutes: 15,
     tags: [
       "Healthcare",

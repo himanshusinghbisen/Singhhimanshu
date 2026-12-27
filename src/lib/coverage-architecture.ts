@@ -3,7 +3,7 @@ import type { BlogPost } from "@/lib/posts";
 /**
  * Healthcare payer business architecture.
  * Part 1 only. Later parts stay unwritten until this one is ready to publish.
- * Published 2026-11-02 so a production build includes it.
+ * Published 2026-11-08 so a production build includes it.
  */
 export const coverageArchitecture: BlogPost[] = [
   {
@@ -15,7 +15,7 @@ export const coverageArchitecture: BlogPost[] = [
       "Healthcare Payer Business Architecture: 5 Core Entities Explained",
     seoDescription:
       "Learn how carriers, sponsors, policies, plans, and benefits work together in healthcare payer business architecture across commercial, Medicare, and Medicaid programs.",
-    date: "2026-11-02",
+    date: "2026-11-08",
     readingMinutes: 12,
     tags: ["Healthcare", "Business Architecture", "Payer Systems"],
     body: [

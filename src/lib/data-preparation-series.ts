@@ -9,7 +9,7 @@ export const dataPreparationSeries: BlogPost[] = [
     seoTitle: "Data Understanding and Preparation in Data Science: Python Guide",
     seoDescription:
       "Learn practical data profiling, quality assessment, missing-value handling, duplicate detection, outlier analysis, EDA, and leakage-safe preprocessing with Python.",
-    date: "2026-11-16",
+    date: "2026-11-14",
     readingMinutes: 13,
     tags: ["Data Science", "Python", "Pandas", "Data Quality", "EDA"],
     body: [

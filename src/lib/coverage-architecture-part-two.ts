@@ -9,7 +9,7 @@ export const coverageArchitecturePartTwo: BlogPost[] = [
     seoTitle: "Healthcare Payer Data Model: Entity Relationships and Coverage Programs",
     seoDescription:
       "Learn how to model carrier, sponsor, policy, plan, benefit, program, eligibility, enrollment, and dual-eligible coverage relationships in a healthcare payer platform.",
-    date: "2026-11-16",
+    date: "2026-11-11",
     readingMinutes: 14,
     tags: ["Healthcare", "Data Architecture", "Payer Systems", "Medicare", "Medicaid"],
     body: [

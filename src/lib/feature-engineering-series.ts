@@ -11,7 +11,7 @@ export const featureEngineeringSeries: BlogPost[] = [
       "Feature Engineering in Data Science: Windows, Encoding, and Leakage-Safe Pipelines",
     seoDescription:
       "Learn practical feature engineering for analysis and machine learning, including observation windows, aggregations, categorical encoding, and leakage prevention with Python.",
-    date: "2026-12-26",
+    date: "2026-11-20",
     readingMinutes: 14,
     tags: [
       "Data Science",

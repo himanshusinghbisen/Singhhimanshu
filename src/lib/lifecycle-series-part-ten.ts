@@ -10,7 +10,7 @@ export const lifecycleSeriesPartTen: BlogPost[] = [
       "Machine Learning Monitoring: Data Drift, Outcome Tracking, and Retraining",
     seoDescription:
       "Learn how to monitor a deployed model for data drift, score changes, delayed outcomes, and business impact, and when to retrain or reframe the decision.",
-    date: "2026-12-26",
+    date: "2026-12-22",
     readingMinutes: 13,
     tags: [
       "Data Science",

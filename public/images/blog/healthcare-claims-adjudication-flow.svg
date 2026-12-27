@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="680" viewBox="0 0 1500 680">
+<rect width="1500" height="680" fill="#fbfaf6"/>
+<text x="60" y="70" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#18263b">Claims adjudication resolves context before it applies rules</text>
+<g font-family="Arial,sans-serif">
+<rect x="60" y="130" width="320" height="220" rx="18" fill="#e8eef5" stroke="#7890aa" stroke-width="2"/>
+<text x="90" y="185" font-size="24" font-weight="700" fill="#18263b">1. Identity</text>
+<text x="90" y="230" font-size="19" fill="#596579">Member, provider,</text>
+<text x="90" y="262" font-size="19" fill="#596579">billing entity, claim ID</text>
+<rect x="410" y="130" width="320" height="220" rx="18" fill="#e8eef5" stroke="#7890aa" stroke-width="2"/>
+<text x="440" y="185" font-size="24" font-weight="700" fill="#18263b">2. Coverage</text>
+<text x="440" y="230" font-size="19" fill="#596579">Enrollment on the</text>
+<text x="440" y="262" font-size="19" fill="#596579">date of service</text>
+<rect x="760" y="130" width="320" height="220" rx="18" fill="#e8eef5" stroke="#7890aa" stroke-width="2"/>
+<text x="790" y="185" font-size="24" font-weight="700" fill="#18263b">3. Clinical rules</text>
+<text x="790" y="230" font-size="19" fill="#596579">Benefits, auth,</text>
+<text x="790" y="262" font-size="19" fill="#596579">coding, COB</text>
+<rect x="1110" y="130" width="330" height="220" rx="18" fill="#e8eef5" stroke="#7890aa" stroke-width="2"/>
+<text x="1140" y="185" font-size="24" font-weight="700" fill="#18263b">4. Financial result</text>
+<text x="1140" y="230" font-size="19" fill="#596579">Allowed, paid,</text>
+<text x="1140" y="262" font-size="19" fill="#596579">denied, or pended</text>
+<rect x="180" y="420" width="1140" height="180" rx="20" fill="#f6e9d4" stroke="#bd8b48" stroke-width="2"/>
+<text x="750" y="485" font-size="26" font-weight="700" text-anchor="middle" fill="#744d1d">Keep the submitted claim, the working claim, and the finalized result</text>
+<text x="750" y="530" font-size="20" text-anchor="middle" fill="#744d1d">A later adjustment should not erase what was originally received or first paid</text>
+<text x="750" y="568" font-size="20" text-anchor="middle" fill="#744d1d">Pend is a controlled pause, not a silent failure</text>
+</g>
+</svg>

@@ -133,7 +133,7 @@ export const featureEngineeringSeries: BlogPost[] = [
       "The output is not merely a wide spreadsheet. It is a governed analytical asset: the prepared inputs, the feature logic, the fitted preprocessing objects, and the evidence that the table matches the decision defined in Part 1.",
       { type: "heading", text: "Conclusion" },
       "Feature engineering turns prepared data into representations a model or analysis can use. The work is less about inventing clever columns and more about matching grain, time, and decision context. Windows, aggregations, encodings, and transforms are useful when they preserve availability and can be reproduced. They are harmful when they leak the future or change meaning between training and scoring.",
-      "The next step is modeling: choosing a baseline and a candidate method, training with the prepared feature table, and keeping the experiment aligned to the original decision. That will be the focus of Part 5.",
+      "The next step is exploratory analysis: looking at distributions, relationships, and unexpected patterns before a model is asked for an opinion. That is the focus of Part 5.",
       { type: "heading", text: "References and further reading" },
       {
         type: "links",

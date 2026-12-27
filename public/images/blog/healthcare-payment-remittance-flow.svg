@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="640" viewBox="0 0 1500 640">
+<rect width="1500" height="640" fill="#fbfaf6"/>
+<text x="60" y="70" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#18263b">Payment, remittance, and notice explain the same finalized claim</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="80" y="140" width="300" height="180" rx="16" fill="#e8eef5" stroke="#7890aa" stroke-width="2"/>
+<text x="230" y="210" font-size="24" font-weight="700" fill="#18263b">Payment</text>
+<text x="230" y="250" font-size="18" fill="#596579">Check or EFT</text>
+<text x="230" y="282" font-size="18" fill="#596579">Payee and cycle totals</text>
+<rect x="430" y="140" width="300" height="180" rx="16" fill="#e8eef5" stroke="#7890aa" stroke-width="2"/>
+<text x="580" y="210" font-size="24" font-weight="700" fill="#18263b">Remittance</text>
+<text x="580" y="250" font-size="18" fill="#596579">835 or paper advice</text>
+<text x="580" y="282" font-size="18" fill="#596579">Allowed, paid, reasons</text>
+<rect x="780" y="140" width="300" height="180" rx="16" fill="#e8eef5" stroke="#7890aa" stroke-width="2"/>
+<text x="930" y="210" font-size="24" font-weight="700" fill="#18263b">Member notice</text>
+<text x="930" y="250" font-size="18" fill="#596579">EOB or MSN</text>
+<text x="930" y="282" font-size="18" fill="#596579">What the member owes</text>
+<rect x="1130" y="140" width="290" height="180" rx="16" fill="#f6e9d4" stroke="#bd8b48" stroke-width="2"/>
+<text x="1275" y="210" font-size="24" font-weight="700" fill="#744d1d">Adjustment</text>
+<text x="1275" y="250" font-size="18" fill="#744d1d">New claim version</text>
+<text x="1275" y="282" font-size="18" fill="#744d1d">Original result kept</text>
+</g>
+<path d="M380 230 H430 M730 230 H780 M1080 230 H1130" stroke="#7890aa" stroke-width="4"/>
+<rect x="180" y="390" width="1140" height="170" rx="20" fill="#18263b"/>
+<text x="750" y="455" font-size="24" text-anchor="middle" fill="#fffdf8">Reconcile the payment cycle to the remittance and the finalized claims</text>
+<text x="750" y="500" font-size="20" text-anchor="middle" fill="#d9d1c2">A later appeal or recovery should reference the claim version, not overwrite it</text>
+<text x="750" y="535" font-size="20" text-anchor="middle" fill="#d9d1c2">Provider-level offsets stay separate from a claim’s allowed amount</text>
+</svg>

@@ -286,6 +286,7 @@ ORDER BY source_updated_at, order_id;`,
     summary:
       "Part 7 of 10. Beat a simple baseline, add complexity only when the errors justify it, and trust the score you did not train on.",
     date: "2026-12-07",
+    dateModified: "2026-12-26",
     readingMinutes: 7,
     tags: ["Machine Learning", "Modeling", "Lifecycle"],
     body: [
@@ -300,7 +301,7 @@ ORDER BY source_updated_at, order_id;`,
           "The training curve can keep falling after the model has started memorizing. The validation curve is the one that counts.",
       },
       "Proof is a split you did not train on. Cross-validation estimates how the score moves across folds. A final holdout, touched once, is the number you report. Hyperparameter tuning belongs inside the training folds. A tune that peeks at the holdout is another way to memorize. Watch the pair of curves: when training error keeps dropping and validation error turns up, the model is fitting the sample, not the process that will produce next month’s rows.",
-      "Report the baseline, the model, and the gap, on the metric from part 1. A lift that does not survive the holdout is not a lift. Next week is the last part: the picture and the sentence a stakeholder can use.",
+      "Report the baseline, the model, and the gap, on the metric from part 1. A lift that does not survive the holdout is not a lift. Part 8 is the picture and the sentence a stakeholder can use.",
     ],
   },
   {
@@ -309,6 +310,7 @@ ORDER BY source_updated_at, order_id;`,
     summary:
       "Part 8 of 10. Choose the chart for the comparison you need, and decide whether the audience needs a live dashboard or a frozen argument.",
     date: "2026-12-14",
+    dateModified: "2026-12-26",
     readingMinutes: 6,
     tags: ["Data Science", "Visualization", "Lifecycle"],
     body: [
@@ -323,7 +325,7 @@ ORDER BY source_updated_at, order_id;`,
       },
       "The narrative is the business consequence, then the evidence, then what you recommend and what would change your mind. Model names and feature lists are appendix material unless the audience is the person who will maintain the pipeline. A stakeholder who asked about recovery does not need the silhouette score. They need the rate, the comparison, and the action.",
       "Choose the container the same way. A dashboard in Streamlit, Tableau, or Power BI is for a decision that repeats and should move when the data moves. A static chart, written once in Matplotlib, Seaborn, or Plotly and dropped into a note, is for an argument you need to freeze. A live dashboard of an unsettled question invites people to fish. A frozen chart of a settled comparison invites them to decide.",
-      "This series was the loop in order: frame the question, bring the rows in, clean them, shape them, look, mine, model against a baseline, and show the result as a decision. The chart that changes a mind is also the start of the next question. Frame that one before you open the notebook.",
+      "The work so far is the loop through a decision someone can use: frame the question, bring the rows in, clean them, shape them, look, mine, model against a baseline, and show the result. Part 9 is deployment: packaging that validated result, scoring new data, and connecting the score to the decision. The chart that changes a mind is also the start of the next question.",
     ],
   },
 ];

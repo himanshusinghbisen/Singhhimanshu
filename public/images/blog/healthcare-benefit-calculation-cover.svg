@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#f4f0e7"/>
+<rect x="72" y="72" width="1456" height="756" rx="28" fill="#fffdf8" stroke="#d9d1c2" stroke-width="3"/>
+<text x="130" y="190" font-family="Arial,sans-serif" font-size="30" letter-spacing="7" fill="#9b6b2d">HEALTHCARE PAYER ARCHITECTURE · PART 5</text>
+<text x="130" y="285" font-family="Arial,sans-serif" font-size="58" font-weight="700" fill="#18263b">Benefits decide what</text>
+<text x="130" y="360" font-family="Arial,sans-serif" font-size="58" font-weight="700" fill="#18263b">the plan actually pays</text>
+<text x="132" y="420" font-family="Arial,sans-serif" font-size="27" fill="#596579">Allowed amount · cost share · accumulators · limits</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="130" y="530" width="300" height="130" rx="18" fill="#e6edf5" stroke="#7890aa" stroke-width="2"/>
+<text x="280" y="585" font-size="24" font-weight="700" fill="#18263b">Covered?</text>
+<text x="280" y="625" font-size="18" fill="#596579">Benefit + network</text>
+<rect x="470" y="530" width="300" height="130" rx="18" fill="#e6edf5" stroke="#7890aa" stroke-width="2"/>
+<text x="620" y="585" font-size="24" font-weight="700" fill="#18263b">Allowed</text>
+<text x="620" y="625" font-size="18" fill="#596579">Contract or fee</text>
+<rect x="810" y="530" width="300" height="130" rx="18" fill="#e6edf5" stroke="#7890aa" stroke-width="2"/>
+<text x="960" y="585" font-size="24" font-weight="700" fill="#18263b">Cost share</text>
+<text x="960" y="625" font-size="18" fill="#596579">Deductible / coinsurance</text>
+<rect x="1150" y="530" width="320" height="130" rx="18" fill="#f6e9d4" stroke="#bd8b48" stroke-width="2"/>
+<text x="1310" y="585" font-size="24" font-weight="700" fill="#744d1d">Accumulators</text>
+<text x="1310" y="625" font-size="18" fill="#744d1d">Year-to-date limits</text>
+</g>
+<path d="M430 595 H470 M770 595 H810 M1110 595 H1150" stroke="#7890aa" stroke-width="4"/>
+<text x="800" y="760" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#744d1d">The billed amount is not the allowed amount, and the allowed amount is not the paid amount</text>
+</svg>

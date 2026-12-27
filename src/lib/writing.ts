@@ -5,6 +5,7 @@ export type WritingSectionId = "healthcare" | "data-science";
 const healthcareSlugs = new Set([
   "healthcare-payer-business-architecture",
   "healthcare-payer-data-model-entity-relationships",
+  "healthcare-eligibility-and-enrollment-workflows",
   "beyond-pay-and-chase-payment-integrity-engine",
   "payment-integrity-architecture-notes",
   "ssis-to-glue-claims-pipelines",
@@ -21,6 +22,7 @@ export const writingSections = [
     topics: [
       "Payer business architecture",
       "Coverage program data models",
+      "Eligibility and enrollment workflows",
       "Medicare, Medicaid, Marketplace, and dual eligibility",
       "Payer data models",
       "Claims processing",
@@ -37,6 +39,7 @@ export const writingSections = [
     topics: [
       "Data science lifecycle",
       "Data collection",
+      "Feature engineering",
       "Machine learning",
       "Data engineering",
     ],

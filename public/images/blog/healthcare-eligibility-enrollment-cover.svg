@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#f4f0e7"/>
+<rect x="72" y="72" width="1456" height="756" rx="28" fill="#fffdf8" stroke="#d9d1c2" stroke-width="3"/>
+<text x="130" y="190" font-family="Arial,sans-serif" font-size="30" letter-spacing="7" fill="#9b6b2d">HEALTHCARE PAYER ARCHITECTURE · PART 3</text>
+<text x="130" y="285" font-family="Arial,sans-serif" font-size="58" font-weight="700" fill="#18263b">Eligibility is not</text>
+<text x="130" y="360" font-family="Arial,sans-serif" font-size="58" font-weight="700" fill="#18263b">the same as enrollment</text>
+<text x="132" y="420" font-family="Arial,sans-serif" font-size="27" fill="#596579">Determination · selection · effectuation · overlapping coverage</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="130" y="530" width="250" height="130" rx="18" fill="#e6edf5" stroke="#7890aa" stroke-width="2"/>
+<text x="255" y="585" font-size="25" font-weight="700" fill="#18263b">Apply</text>
+<text x="255" y="625" font-size="18" fill="#596579">Source + dates</text>
+<rect x="420" y="530" width="250" height="130" rx="18" fill="#e6edf5" stroke="#7890aa" stroke-width="2"/>
+<text x="545" y="585" font-size="25" font-weight="700" fill="#18263b">Determine</text>
+<text x="545" y="625" font-size="18" fill="#596579">Eligibility result</text>
+<rect x="710" y="530" width="250" height="130" rx="18" fill="#e6edf5" stroke="#7890aa" stroke-width="2"/>
+<text x="835" y="585" font-size="25" font-weight="700" fill="#18263b">Select</text>
+<text x="835" y="625" font-size="18" fill="#596579">Plan or assignment</text>
+<rect x="1000" y="530" width="250" height="130" rx="18" fill="#e6edf5" stroke="#7890aa" stroke-width="2"/>
+<text x="1125" y="585" font-size="25" font-weight="700" fill="#18263b">Effectuate</text>
+<text x="1125" y="625" font-size="18" fill="#596579">Active coverage</text>
+<rect x="1290" y="530" width="180" height="130" rx="18" fill="#f6e9d4" stroke="#bd8b48" stroke-width="2"/>
+<text x="1380" y="585" font-size="23" font-weight="700" fill="#744d1d">Maintain</text>
+<text x="1380" y="625" font-size="18" fill="#744d1d">History</text>
+</g>
+<path d="M380 595 H420 M670 595 H710 M960 595 H1000 M1250 595 H1290" stroke="#7890aa" stroke-width="4"/>
+<text x="800" y="760" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#744d1d">A person can be eligible and still not enrolled — and enrolled in more than one program</text>
+</svg>

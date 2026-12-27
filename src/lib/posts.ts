@@ -1,7 +1,9 @@
 import { lifecycleSeries } from "./lifecycle-series";
 import { coverageArchitecture } from "./coverage-architecture";
 import { coverageArchitecturePartTwo } from "./coverage-architecture-part-two";
+import { coverageArchitecturePartThree } from "./coverage-architecture-part-three";
 import { dataPreparationSeries } from "./data-preparation-series";
+import { featureEngineeringSeries } from "./feature-engineering-series";
 
 export type BlogFigure = {
   type: "figure";
@@ -53,8 +55,10 @@ export type BlogPost = {
 export const posts: BlogPost[] = [
   ...coverageArchitecture,
   ...coverageArchitecturePartTwo,
+  ...coverageArchitecturePartThree,
   ...lifecycleSeries,
   ...dataPreparationSeries,
+  ...featureEngineeringSeries,
   {
     slug: "sampling-variability-standard-error",
     title: "Sampling variability: why two samples from the same population disagree",

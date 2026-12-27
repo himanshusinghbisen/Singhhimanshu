@@ -11,7 +11,7 @@ export const coverageArchitecturePartFive: BlogPost[] = [
       "Healthcare Benefit Calculation: Deductibles, Accumulators, and Plan Payment",
     seoDescription:
       "Learn how payer platforms calculate allowed amounts, member cost sharing, deductibles, out-of-pocket limits, and benefit accumulators during claims adjudication.",
-    date: "2026-12-26",
+    date: "2026-12-20",
     readingMinutes: 14,
     tags: [
       "Healthcare",

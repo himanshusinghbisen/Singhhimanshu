@@ -11,7 +11,7 @@ export const coverageArchitecturePartSix: BlogPost[] = [
       "Healthcare Claim Payment, Remittance Advice, and Adjustments",
     seoDescription:
       "Learn how payer platforms issue claim payments, produce remittance advice, process adjustments, and preserve history for appeals and payment integrity.",
-    date: "2026-12-26",
+    date: "2026-12-22",
     readingMinutes: 14,
     tags: [
       "Healthcare",

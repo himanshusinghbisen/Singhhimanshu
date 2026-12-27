@@ -62,6 +62,36 @@ export function sectionForPost(post: Pick<BlogPost, "slug">) {
   return section;
 }
 
+const seriesOrder: Record<WritingSectionId, string[]> = {
+  healthcare: [
+    "healthcare-payer-business-architecture",
+    "healthcare-payer-data-model-entity-relationships",
+    "healthcare-eligibility-and-enrollment-workflows",
+    "healthcare-claims-intake-and-adjudication",
+    "healthcare-benefit-calculation-and-accumulators",
+    "healthcare-payment-remittance-and-adjustments",
+  ],
+  "data-science": [
+    "problem-framing-before-the-model",
+    "data-collection-and-ingestion",
+    "data-understanding-and-preparation",
+    "feature-engineering-for-analysis-and-models",
+    "exploratory-data-analysis",
+    "data-mining-and-pattern-discovery",
+    "modeling-baselines-and-validation",
+    "visualization-and-data-storytelling",
+    "model-deployment-and-scoring",
+    "model-monitoring-drift-and-feedback",
+  ],
+};
+
 export function postsInSection(id: WritingSectionId) {
-  return getAllPosts().filter((post) => sectionForPost(post).id === id);
+  const posts = getAllPosts().filter((post) => sectionForPost(post).id === id);
+  const bySlug = new Map(posts.map((post) => [post.slug, post]));
+  const series = seriesOrder[id]
+    .map((slug) => bySlug.get(slug))
+    .filter((post): post is BlogPost => Boolean(post));
+  const seriesSlugs = new Set(seriesOrder[id]);
+  const rest = posts.filter((post) => !seriesSlugs.has(post.slug));
+  return [...series, ...rest];
 }

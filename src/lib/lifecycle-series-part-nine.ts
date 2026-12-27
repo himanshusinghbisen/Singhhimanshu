@@ -10,7 +10,7 @@ export const lifecycleSeriesPartNine: BlogPost[] = [
       "Machine Learning Model Deployment: Packaging, Scoring, and Rollback",
     seoDescription:
       "Learn how to deploy a validated machine learning model with versioned pipelines, batch or online scoring, decision integration, monitoring hooks, and rollback.",
-    date: "2026-12-26",
+    date: "2026-12-12",
     readingMinutes: 13,
     tags: [
       "Data Science",

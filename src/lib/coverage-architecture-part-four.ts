@@ -10,7 +10,7 @@ export const coverageArchitecturePartFour: BlogPost[] = [
       "Healthcare Claims Intake and Adjudication: Matching, Edits, and Finalization",
     seoDescription:
       "Learn how a payer platform receives claims, matches member and coverage history, applies edits and pricing, and finalizes payment, denial, or pend decisions.",
-    date: "2026-12-26",
+    date: "2026-12-16",
     readingMinutes: 15,
     tags: [
       "Healthcare",

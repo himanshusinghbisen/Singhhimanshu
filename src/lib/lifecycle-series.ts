@@ -3,7 +3,7 @@ import type { BlogPost } from "@/lib/posts";
 /**
  * End-to-end data science lifecycle series.
  * Production shows each part on its publication date. Development shows all planned parts.
- * Publication dates: Oct 26, Nov 2, Nov 23, Nov 30, Dec 7, Dec 14 (2026).
+ * Publication dates run in series order from November into December 2026.
  */
 export const lifecycleSeries: BlogPost[] = [
   {
@@ -11,7 +11,7 @@ export const lifecycleSeries: BlogPost[] = [
     title: "Problem framing: the question before the model",
     summary:
       "Part 1 of 10. Translate a business problem into an analytical question, define the target and success metrics, and make the constraints explicit before choosing a model.",
-    date: "2026-10-26",
+    date: "2026-11-05",
     readingMinutes: 14,
     tags: ["Data Science", "Problem Framing", "Machine Learning", "Lifecycle"],
     body: [
@@ -70,7 +70,7 @@ export const lifecycleSeries: BlogPost[] = [
     title: "Data collection and ingestion: building a reliable data foundation",
     summary:
       "Part 2 of 10. Build a reliable data foundation with source discovery, SQL and API extraction, batch and streaming patterns, data contracts, validation, orchestration, and lineage.",
-    date: "2026-11-02",
+    date: "2026-11-07",
     readingMinutes: 21,
     tags: ["Data Engineering", "ETL", "APIs", "Data Pipelines", "Lifecycle"],
     body: [
@@ -239,7 +239,7 @@ ORDER BY source_updated_at, order_id;`,
     title: "Exploratory analysis: what the data is willing to say",
     summary:
       "Part 5 of 10. Distributions, relationships, and a correlation grid. A pattern at this stage is a hypothesis, not a finding for the steering committee.",
-    date: "2026-11-23",
+    date: "2026-11-25",
     readingMinutes: 6,
     tags: ["Data Science", "Exploratory Analysis", "Lifecycle"],
     body: [
@@ -262,7 +262,7 @@ ORDER BY source_updated_at, order_id;`,
     title: "Data mining: finding structure you did not label",
     summary:
       "Part 6 of 10. Principal components, clusters, and association rules. They propose a structure. They do not prove a cause.",
-    date: "2026-11-30",
+    date: "2026-11-26",
     readingMinutes: 7,
     tags: ["Data Science", "Data Mining", "Lifecycle"],
     body: [
@@ -285,7 +285,7 @@ ORDER BY source_updated_at, order_id;`,
     title: "Modeling: a baseline, then a harder model, then proof",
     summary:
       "Part 7 of 10. Beat a simple baseline, add complexity only when the errors justify it, and trust the score you did not train on.",
-    date: "2026-12-07",
+    date: "2026-11-28",
     dateModified: "2026-12-26",
     readingMinutes: 7,
     tags: ["Machine Learning", "Modeling", "Lifecycle"],
@@ -309,7 +309,7 @@ ORDER BY source_updated_at, order_id;`,
     title: "Visualization: the chart has to carry a decision",
     summary:
       "Part 8 of 10. Choose the chart for the comparison you need, and decide whether the audience needs a live dashboard or a frozen argument.",
-    date: "2026-12-14",
+    date: "2026-12-04",
     dateModified: "2026-12-26",
     readingMinutes: 6,
     tags: ["Data Science", "Visualization", "Lifecycle"],
